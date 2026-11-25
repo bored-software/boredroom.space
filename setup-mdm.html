@@ -112,6 +112,7 @@
     <tr><td data-label="Key"><code>roomName</code></td><td data-label="Type">string</td><td data-label="Value">Text at the top of the board.</td><td data-label="Where to get it">Whatever people call the room. One per iPad. Leave it out of a configuration shared by every iPad: setup then asks once, pre-filled with the room's name from Google.</td></tr>
     <tr><td data-label="Key"><code>pin</code></td><td data-label="Type">string</td><td data-label="Value">Exactly 4 digits.</td><td data-label="Where to get it">Your choice. One per fleet is fine; it only guards the app's settings.</td></tr>
     <tr><td data-label="Key"><code>allowBooking</code></td><td data-label="Type">boolean</td><td data-label="Value">Show "Book now" when the room is free.</td><td data-label="Where to get it">Requires "Make changes to events" on the share and the "can change calendars" admin setting.</td></tr>
+    <tr><td data-label="Key"><code>checkIn</code><br><span class="small">1.2 and later</span></td><td data-label="Type">string</td><td data-label="Value"><code>off</code>, <code>5</code> or <code>10</code>. With 5 or 10, a meeting no one checks into at the iPad within that many minutes of its start gives the room back, for that one meeting only (the rest of a recurring series is untouched).</td><td data-label="Where to get it">Your policy. Requires "Make changes to events" on the share. Google tells the organizer the room declined. Locks the Require check-in switch. How it behaves: <a href="setup-manual.html#check-in">Check-in at the door</a>.</td></tr>
     <tr><td data-label="Key"><code>showMeetingTitles</code></td><td data-label="Type">boolean</td><td data-label="Value">false shows "Meeting" instead of titles. Private meetings never show their title regardless.</td><td data-label="Where to get it">Your policy.</td></tr>
     <tr><td data-label="Key"><code>background</code></td><td data-label="Type">string</td><td data-label="Value"><code>midnight</code> <code>slate</code> <code>ocean</code> <code>plum</code> <code>charcoal</code></td><td data-label="Where to get it">Your choice.</td></tr>
     <tr><td data-label="Key"><code>font</code></td><td data-label="Type">string</td><td data-label="Value"><code>classic</code> <code>inter</code> <code>manrope</code> <code>publicsans</code> <code>sourcesans</code> <code>geist</code> <code>hanken</code> <code>archivo</code></td><td data-label="Where to get it">Your choice. <code>classic</code> is Apple's San Francisco; the rest ship inside the app.</td></tr>
@@ -140,6 +141,8 @@
   &lt;string&gt;4821&lt;/string&gt;
   &lt;key&gt;allowBooking&lt;/key&gt;
   &lt;true/&gt;
+  &lt;key&gt;checkIn&lt;/key&gt;
+  &lt;string&gt;10&lt;/string&gt;
   &lt;key&gt;showMeetingTitles&lt;/key&gt;
   &lt;true/&gt;
   &lt;key&gt;background&lt;/key&gt;
@@ -166,6 +169,7 @@
     <tr><td data-label="Configuration key">roomName</td><td data-label="Value type">String</td><td data-label="Configuration value">Board Room</td></tr>
     <tr><td data-label="Configuration key">pin</td><td data-label="Value type">String</td><td data-label="Configuration value">4821</td></tr>
     <tr><td data-label="Configuration key">allowBooking</td><td data-label="Value type">Boolean</td><td data-label="Configuration value">true</td></tr>
+    <tr><td data-label="Configuration key">checkIn</td><td data-label="Value type">String</td><td data-label="Configuration value">10</td></tr>
     <tr><td data-label="Configuration key">showMeetingTitles</td><td data-label="Value type">Boolean</td><td data-label="Configuration value">true</td></tr>
     <tr><td data-label="Configuration key">alwaysOn</td><td data-label="Value type">Boolean</td><td data-label="Configuration value">false</td></tr>
     <tr><td data-label="Configuration key">activeDays</td><td data-label="Value type">String</td><td data-label="Configuration value">Mon,Tue,Wed,Thu,Fri</td></tr>

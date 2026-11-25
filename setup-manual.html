@@ -147,9 +147,27 @@
   </ol>
 
   <h2>Changing things later</h2>
-  <p>On the board, press and hold the faint rounded tab in the bottom-right corner for one second. Enter the PIN. Settings opens: room name, which room, show or hide meeting titles, font, background (including your own photo), booking on or off, hours, change PIN. Tap <strong>Done</strong> to go back to the board.</p>
+  <p>On the board, press and hold the faint rounded tab in the bottom-right corner for one second. Enter the PIN. Settings opens: room name, which room, show or hide meeting titles, font, background (including your own photo), booking on or off, check-in, hours, change PIN. Tap <strong>Done</strong> to go back to the board.</p>
   <p><strong>Change the room from your iPhone.</strong> Hold the corner tab › PIN › Settings › <strong>Room</strong> › <strong>"Change from iPhone"</strong>, then scan the code with Bored Room on your iPhone. It goes straight to the questions: same Google account, no new PIN. When you tap <strong>"Set up the iPad"</strong>, Settings closes and the board shows the new room.</p>
   <p><strong>Forgot the PIN?</strong> Tap <strong>Forgot PIN?</strong> on the PIN screen, tap <strong>Verify with Google</strong> and sign in with the same Google account, then pick a new PIN. The iPad stays on the wall.</p>
+
+  <h2 id="check-in">Check-in at the door (optional)</h2>
+  <p>People book a room from their desk and never show up, and the room looks taken all morning. With check-in on, a meeting nobody claims at the door gives the room back. Bored Room 1.2 and later; off unless you turn it on.</p>
+  <p><strong>What people see.</strong> A <strong>Check in</strong> button appears on the board 5 minutes before each meeting. One tap and the board goes Busy with that meeting and says when it was checked in. If nobody taps it within 5 or 10 minutes of the start (you choose), the room is released: the board goes Free and says <strong>"Released at 9:05. No one checked in."</strong>, and anyone can use <strong>Book now</strong>.</p>
+  <p><strong>What happens in Google.</strong> The room declines that one meeting. The meeting itself stays on everyone's calendar, a repeating meeting keeps the room on every other date, and Google emails the organizer that the room declined, so nobody walks in expecting it.</p>
+  <p><strong>Turn it on.</strong> Releasing a room means changing its calendar, so the account the iPad uses needs more access to the room than it needs to show the board:</p>
+  <ol>
+    <li>As a Google admin, go to <a href="https://calendar.google.com">calendar.google.com</a>. Hover over the room under <strong>Other calendars</strong> › three dots (⋮) › <strong>Settings and sharing</strong>.</li>
+    <li>Under <strong>Shared with</strong>, click <strong>Add people and groups</strong>, enter the account the iPad is signed in with, and pick <strong>Make changes to events</strong>. Click <strong>Send</strong>. Repeat for each room.</li>
+    <li>On the iPad: hold the corner tab › PIN › Settings › <strong>Check-in</strong> › turn on <strong>Require check-in</strong>, then choose 5 or 10 minutes under <strong>Release the room after</strong>.</li>
+  </ol>
+  <p>The board is careful about what it releases:</p>
+  <ul>
+    <li>Only a meeting the iPad was showing before it started. If the app was restarted or wasn't on screen around the start, that meeting is left alone.</li>
+    <li>Never an all-day booking.</li>
+    <li>Never a meeting booked with <strong>Book now</strong> at the door: someone was standing there.</li>
+    <li>Never a meeting as short as the waiting time itself.</li>
+  </ul>
 
   <h2 id="good-to-know">Good to know</h2>
   <ul>
@@ -170,6 +188,8 @@
     <li><strong>Google says access is blocked, or that your admin hasn't allowed the app.</strong> Your organization only lets approved apps use Google accounts. A Google admin allows it once: admin.google.com › <strong>Security</strong> › <strong>Access and data control</strong> › <strong>API controls</strong> › <strong>Manage third-party app access</strong> › find Bored Room › set it to <strong>Trusted</strong>. The exact permissions it asks for, and its client ID, are on the <a href="privacy.html#google-permissions">privacy page</a>. Or email us and we'll walk them through it.</li>
     <li><strong>"Book now" isn't on the board.</strong> It only appears when the room is free for at least 15 minutes, so it hides just before the next meeting and while the room is busy. If it never appears, booking is turned off in Settings (<strong>Allow booking from this iPad</strong>).</li>
     <li><strong>"Book now" doesn't work.</strong> Hold the corner tab › PIN › <strong>Disconnect Google Calendar</strong>, connect it again, and tick <strong>Select all</strong> on Google's permission screen.</li>
+    <li><strong>"Require check-in" is grayed out.</strong> The account the iPad uses can't change the room's calendar yet. Do steps 1 and 2 under <a href="#check-in">Check-in at the door</a>, then open Settings again. If Settings says to disconnect and connect again, do that and tick <strong>Select all</strong> on Google's permission screen.</li>
+    <li><strong>No Check in button for a meeting.</strong> It shows from 5 minutes before the start, and only for meetings the room accepted. A meeting booked while the room was already taken is declined by the room and never appears on the board.</li>
     <li><strong>Meetings show as "Meeting" with no title.</strong> "Show meeting titles" is off in Settings.</li>
     <li><strong>The screen is black.</strong> It's outside the hours you set. Touch it to see the board for a minute; hold the corner tab › PIN › Settings › Hours to change the schedule.</li>
     <li><strong>You forgot the PIN.</strong> Hold the corner tab › <strong>Forgot PIN?</strong> › <strong>Verify with Google</strong> with the same Google account › new PIN.</li>
