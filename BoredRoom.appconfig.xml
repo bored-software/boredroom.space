@@ -142,7 +142,7 @@
     </field>
     <field keyName="checkIn" type="select">
       <label><language value="en-US">Require check-in</language></label>
-      <description><language value="en-US">Release a booking for that one meeting when no one checks in at the iPad within 5 or 10 minutes of the start. Needs "Make changes to events" on the room. Bored Room 1.2 and later.</language></description>
+      <description><language value="en-US">Release a booking for that one meeting when no one checks in at the iPad within 5 or 10 minutes of the start. Needs "Make changes and see all event details" on the room. Bored Room 1.2 and later.</language></description>
       <options>
         <option value="off"><language value="en-US">Off</language></option>
         <option value="5"><language value="en-US">5 minutes</language></option>
