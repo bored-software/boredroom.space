@@ -212,7 +212,7 @@
   <h2>If something's off</h2>
   <ul>
     <li><strong>App shows setup instead of the board.</strong> Expected with <code>calendarIds</code>: it's asking for the room and its name. Otherwise one of the four core keys is missing or the dictionary isn't reaching the app. Check the profile is scoped to the device and the bundle ID matches.</li>
-    <li><strong>The three setup choices are back after someone tapped "Remove service account."</strong> That removes the key your MDM pushed, and the app only reinstalls it when it starts. Restart the iPad from your MDM (Restart Device), or close and reopen Bored Room. It comes back at the room picker; pick the room and the board returns. If the list is empty right after a restart, the Wi-Fi wasn't up yet: tap Try again. A later update hides that button when the key comes from your MDM.</li>
+    <li><strong>The three setup choices are back after someone tapped "Remove service account."</strong> That removes the key your MDM pushed, and the app only reinstalls it when it starts. Restart the iPad from your MDM (Restart Device), or close and reopen Bored Room. It comes back at the room picker; pick the room and the board returns. If the list is empty right after a restart, the Wi-Fi wasn't up yet: tap Try again. Bored Room 1.1.1 and later hide that button while the key comes from your MDM.</li>
     <li><strong>"Redownload Unavailable with This Apple Account" on the iPad, or it asks for an Apple Account.</strong> The iPad has no Bored Room license assigned. Assign device licenses in Apple Business (B) and push the app again.</li>
     <li><strong>Managed values never show up, and Settings has no "managed by your organization" banner.</strong> The app on that iPad isn't managed: it was installed by hand or from TestFlight. Push the app from the MDM (it takes over an App Store copy) or delete a TestFlight build first.</li>
     <li><strong>"That file isn't a service account key" at launch.</strong> The <code>serviceAccountKey</code> value is truncated or not valid base64/JSON. Re-paste.</li>
@@ -229,7 +229,7 @@
 <footer>
   <div class="wrap">
     <div>Bored Room is a product of <a href="https://www.bacstech.io">BACS Tech, Inc.</a> &middot; <a href="mailto:boredroom@bacstech.io">boredroom@bacstech.io</a></div>
-    <div class="ver">Bored Room 1.1 &middot; iPad (iPadOS 17+), set up from iPhone (iOS 17+) &middot; <a href="https://apps.apple.com/app/id6822410239">App Store</a></div>
+    <div class="ver">Bored Room 1.3 &middot; iPad (iPadOS 17+), set up from iPhone (iOS 17+) &middot; <a href="https://apps.apple.com/app/id6822410239">App Store</a></div>
     <div><a href="privacy.html">Privacy policy</a> &middot; <a href="setup.html">Setup</a></div>
   </div>
 </footer>
