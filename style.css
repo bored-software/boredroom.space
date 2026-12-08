@@ -159,8 +159,8 @@ section + section { border-top: 1px solid var(--chrome); }
 
 /* Privacy block: the list of what isn't collected is the point */
 .nots { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 10px; max-width: var(--measure); }
-.nots li { display: flex; gap: 12px; align-items: baseline; }
-.nots li::before { content: "—"; color: var(--steel); flex: none; }
+.nots li { position: relative; padding-left: 30px; }
+.nots li::before { content: "—"; color: var(--steel); position: absolute; left: 0; }
 
 .plain { border-left: 4px solid var(--plum); padding: 4px 0 4px 18px; margin: 24px 0; max-width: var(--measure); }
 
